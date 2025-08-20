@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_model_data",
+    "cases": [
+      {"when": {"floats": [14150300]}, "model": {"type": "minecraft:model",
+        "model": "ncca:lobby/portal_middle"}},
+      {"when": {"floats": [14150301]}, "model": {"type": "minecraft:model",
+        "model": "ncca:lobby/portal_home"}},
+      {"when": {"floats": [14150302]}, "model": {"type": "minecraft:model",
+        "model": "ncca:lobby/portal_misc"}}
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/purple_stained_glass"
+    }
+  }
+}

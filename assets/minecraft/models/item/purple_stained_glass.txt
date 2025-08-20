@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/purple_stained_glass",
+    "overrides": [
+        {"predicate": {"custom_model_data": 14150300}, "model": "ncca:lobby/portal_middle"},
+        {"predicate": {"custom_model_data": 14150301}, "model": "ncca:lobby/portal_home"},
+        {"predicate": {"custom_model_data": 14150302}, "model": "ncca:lobby/portal_misc"}
+    ]
+
+}

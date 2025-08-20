@@ -1,0 +1,29 @@
+{
+    "sources": [
+        {
+            "type": "directory",
+            "source": "wand/circle",
+            "prefix": "wand/circle/"
+        },
+        {
+            "type": "directory",
+            "source": "lobby",
+            "prefix": "lobby/"
+        },
+        {
+            "type": "directory",
+            "source": "wand/cool",
+            "prefix": "wand/cool/"
+        },
+        {
+            "type": "directory",
+            "source": "wand/default",
+            "prefix": "wand/default/"
+        },
+        {
+            "type": "directory",
+            "source": "wand/generic",
+            "prefix": "wand/generic/"
+        }
+	]
+}

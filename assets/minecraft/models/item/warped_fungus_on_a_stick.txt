@@ -1,0 +1,30 @@
+{
+    "parent": "item/handheld_rod",
+    "textures": {
+        "layer0": "item/warped_fungus_on_a_stick"
+    },
+
+    "overrides": [
+        {"predicate": {"custom_model_data": 14150300}, "model": "ncca:wand/default/0"},
+        {"predicate": {"custom_model_data": 14150301}, "model": "ncca:wand/default/1"},
+        {"predicate": {"custom_model_data": 14150302}, "model": "ncca:wand/default/2"},
+        {"predicate": {"custom_model_data": 14150303}, "model": "ncca:wand/default/3"},
+        {"predicate": {"custom_model_data": 14150304}, "model": "ncca:wand/default/4"},
+        {"predicate": {"custom_model_data": 14150305}, "model": "ncca:wand/default/5"},
+        {"predicate": {"custom_model_data": 14150306}, "model": "ncca:wand/default/6"},
+        {"predicate": {"custom_model_data": 14150307}, "model": "ncca:wand/default/7"},
+        {"predicate": {"custom_model_data": 14150308}, "model": "ncca:wand/default/8"},
+        {"predicate": {"custom_model_data": 14150309}, "model": "ncca:wand/default/9"},
+
+        {"predicate": {"custom_model_data": 14151000}, "model": "ncca:wand/generic/0"},
+        {"predicate": {"custom_model_data": 14151001}, "model": "ncca:wand/generic/1"},
+        {"predicate": {"custom_model_data": 14151002}, "model": "ncca:wand/generic/2"},
+        {"predicate": {"custom_model_data": 14151003}, "model": "ncca:wand/generic/3"},
+
+        {"predicate": {"custom_model_data": 14152000}, "model": "ncca:wand/circle/0"},
+        {"predicate": {"custom_model_data": 14152001}, "model": "ncca:wand/circle/1"},
+
+        {"predicate": {"custom_model_data": 14153000}, "model": "ncca:wand/cool/0"},
+        {"predicate": {"custom_model_data": 14153001}, "model": "ncca:wand/cool/1"}
+    ]
+}
